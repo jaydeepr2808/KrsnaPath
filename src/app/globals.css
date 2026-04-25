@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0A0B10;
+  --color-primary: #FF9933; /* Saffron */
+  --color-secondary: #00A8E8; /* Peacock Blue */
+  --color-accent: #FFD700; /* Gold */
+  --color-surface: #12141D;
+  
+  --font-sans: 'Outfit', var(--font-inter), ui-sans-serif, system-ui;
+  --font-serif: 'Playfair Display', serif;
+}
+
+@layer base {
+  :root {
+    --bg: #0A0B10;
+    --text: #F8F4E1;
+    --surface: #12141D;
+    --primary: #FF9933;
+    --secondary: #00A8E8;
+    --accent: #FFD700;
+    
+    /* Smooth Transition for Antigravity feel */
+    transition: font-size 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .vedic-light {
+    --bg: #FFFFFF;
+    --text: #C0392B; /* Darker Reddish Orange for better contrast */
+    --surface: #FFF5E6;
+    --primary: #FF9933;
+    --secondary: #E67E22;
+    --accent: #D35400;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    transition: background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1), color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Font Scaling is now handled via :root font-size in SettingsProvider.tsx */
+  /* All elements using rem will scale automatically */
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    background: linear-gradient(to bottom, var(--text), var(--primary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+
+  .vedic-light h1, .vedic-light h2, .vedic-light h3, .vedic-light h4, .vedic-light h5, .vedic-light h6 {
+    background: none !important;
+    -webkit-background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    color: #D35400 !important;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 153, 51, 0.2);
+  }
+
+  .divine-glow {
+    box-shadow: 0 0 30px rgba(255, 153, 51, 0.3);
+  }
+
+  .gold-border {
+    border: 1px solid rgba(255, 215, 0, 0.3);
+  }
+
+  .divine-gradient {
+    background: linear-gradient(135deg, #FF9933 0%, #FFD700 50%, #00A8E8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .floating {
+    animation: floating 6s ease-in-out infinite;
+  }
+
+  @keyframes floating {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+  }
+
+  .particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    background-image: radial-gradient(circle, rgba(255, 215, 0, 0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+
+  .scroll-indicator {
+    animation: scroll 2s ease-in-out infinite;
+  }
+
+  @keyframes scroll {
+    0%, 100% { transform: translateY(0); opacity: 0.5; }
+    50% { transform: translateY(10px); opacity: 1; }
+  }
+}
+
