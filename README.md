@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# KrsnaPath 🕉️
 
-## Getting Started
+Welcome to **KrsnaPath**, a digital sanctuary designed to bring you closer to the divine. I built this platform to help devotees track their spiritual journey, maintain a steady Japa practice, and dive into the wisdom of the Bhagavad Gita every single day.
 
-First, run the development server:
+## ✨ Live Site
+**Check it out here:** [krsna-path.vercel.app](https://krsna-path.vercel.app)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌟 What's Inside?
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 📿 Your Personal Japa Mala
+I've created a digital counter that feels real. It tracks your rounds and beads with haptic feedback, and every session you finish is instantly saved to your history so you never lose your progress.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 📊 Spiritual Dashboard
+This is the heart of the app. It tracks your "Bhakti Streak" to keep you motivated. Whether you're on the landing page or the dashboard, your rounds, streak, and wisdom scores stay perfectly in sync.
 
-## Learn More
+### 📖 Daily Gita Wisdom
+Every day, the app serves you a fresh verse from the Gita. It’s not just a quote—you get the Sanskrit, the meaning, and a practical way to apply that wisdom to your modern life.
 
-To learn more about Next.js, take a look at the following resources:
+### 🏆 Wisdom Quizzes
+Think you know the Gita? Take the daily quiz based on the verse of the day to test your knowledge and keep your spiritual sharp.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 📅 Never Miss a Holy Day
+The built-in Vaishnav calendar keeps track of Ekadashi and festivals for you. You can even set reminders so you’re always ready for the next divine occasion.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🛠️ How to run it locally
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Clone it: `git clone https://github.com/jaydeepr2808/KrsnaPath.git`
+2. Install things: `npm install`
+3. Start the engine: `npm run dev`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*Note: You'll need to set up your own Firebase keys in a `.env.local` file to get the database working.*
+
+---
+
+**Built with devotion. Hare Krishna!** 🙏✨
